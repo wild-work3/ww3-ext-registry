@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "loomy",
-  "type": "channel",
+  "type": "plugin",
   "name": "讯飞 Loomy（loomy）",
   "description": "讯飞 Loomy 渠道：credential_import 从本机客户端导入 session（或手工粘贴），OpenAI 兼容 SSE 透传，模型前缀 loomy。",
   "author": "wild-work3",

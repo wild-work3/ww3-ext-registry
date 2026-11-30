@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "chatgpt",
-  "type": "channel",
+  "type": "plugin",
   "name": "ChatGPT",
   "description": "ChatGPT chatgpt.com 逆向渠道（Codex webview 指纹；支持对话/联网搜索/生图/参考图改图 与 会话管理）",
   "author": "wild-work3",

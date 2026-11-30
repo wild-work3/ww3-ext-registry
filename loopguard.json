@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "loopguard",
-  "type": "hook",
+  "type": "plugin",
   "name": "思考链死循环守卫",
   "description": "检测思考链死循环（机械复读/空转），命中即中断生成并向下游报错。",
   "author": "wild-work3",

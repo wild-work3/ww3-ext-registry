@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "traework",
-  "type": "channel",
+  "type": "plugin",
   "name": "TraeWork",
   "description": "Trae SOLO（traework / traecode 双变体）渠道插件",
   "author": "wild-work3",

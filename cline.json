@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "cline",
-  "type": "channel",
+  "type": "plugin",
   "name": "Cline 免费池（cline）",
   "description": "Cline 免费模型池渠道：API Key（sk_ 前缀）鉴权，模型面绑死上游 recommended-models 的 free[] 原样透传，OpenAI 兼容 SSE，模型前缀 cline。",
   "author": "wild-work3",

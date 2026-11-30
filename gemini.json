@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "gemini",
-  "type": "channel",
+  "type": "plugin",
   "name": "Gemini Code Assist（gemini）",
   "description": "Gemini Code Assist 渠道（OAuth loopback 登录）：v1internal 信封 + 逐字身份五头，模型前缀 gemini，唯一模型 gemini-3.8-flash，思考档位走 reasoning_effort。",
   "author": "wild-work3",

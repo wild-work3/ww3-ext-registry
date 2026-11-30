@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "codearts",
-  "type": "channel",
+  "type": "plugin",
   "name": "华为云 CodeArts Agent",
   "description": "华为云 CodeArts Agent 渠道（OAuth + DPoP 登录，临时 AK/SK 签名请求，含免费额度目录与积分签到）",
   "author": "wild-work3",

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "glm",
-  "type": "channel",
+  "type": "plugin",
   "name": "智谱清言",
   "description": "智谱清言 chatglm.cn 逆向渠道（IDE 指纹通道；支持主对话/深度思考/沉思/AI搜索/PPT/视频 与文生图/参考图生图）",
   "author": "wild-work3",
