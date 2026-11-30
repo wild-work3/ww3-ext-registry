@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "qoder",
-  "type": "channel",
+  "type": "plugin",
   "name": "Qoder",
   "description": "Qoder 渠道插件：单插件多区（qoder / qodercn / qodercom），COSY 签名 + 嵌套 SSE。",
   "author": "wild-work3",

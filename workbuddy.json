@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "workbuddy",
-  "type": "channel",
+  "type": "plugin",
   "name": "WorkBuddy（国内版 / 国际版）",
   "description": "WorkBuddy 双区渠道：扫码登录（设备流 state 轮询），国内版前缀 workbuddy、国际版前缀 workbuddyai。",
   "author": "wild-work3",

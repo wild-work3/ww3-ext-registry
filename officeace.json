@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "officeace",
-  "type": "channel",
+  "type": "plugin",
   "name": "OfficeAce（华为云盘古助手）",
   "description": "OfficeAce 渠道：device_poll 变体（服务端 state 轮询）自助 OAuth 登录，DPoP + PKCE + 临时 AK/SK 双层凭据，OpenAI 兼容 SSE，模型前缀 officeace。",
   "author": "wild-work3",

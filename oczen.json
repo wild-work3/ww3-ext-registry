@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "oczen",
-  "type": "channel",
+  "type": "plugin",
   "name": "OpenCodeZen（oczen）",
   "description": "OpenCodeZen 渠道：匿名免费通道（Bearer public，/inference）开箱即用，亦可填自备 sk-… key 走键控车道（/zen）；OpenAI 兼容 SSE 透传，模型前缀 oczen。",
   "author": "wild-work3",

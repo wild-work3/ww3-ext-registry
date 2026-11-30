@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "qwenwork",
-  "type": "channel",
+  "type": "plugin",
   "name": "QwenWork",
   "description": "QwenWork（通义千问办公版）渠道：COSY 签名 + 嵌套 SSE，支持 pro/flash/Qwen3.8-Max。",
   "author": "wild-work3",

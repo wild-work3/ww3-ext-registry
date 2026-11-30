@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "kilo",
-  "type": "channel",
+  "type": "plugin",
   "name": "Kilo 免费池（kilo）",
   "description": "Kilo AI 免费池渠道：免密匿名访问（无 Authorization/key/指纹头），服务范围由上游模型清单的 isFree 声明，模型前缀 kilo。",
   "author": "wild-work3",

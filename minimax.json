@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "minimax",
-  "type": "channel",
+  "type": "plugin",
   "name": "MiniMax Code（minimax）",
   "description": "MiniMax Code 中国版渠道：OAuth 设备码（device_poll）登录，Anthropic Messages 协议（出站 OpenAI→Anthropic 转换、入站 SSE→统一事件），模型前缀 minimax。",
   "author": "wild-work3",

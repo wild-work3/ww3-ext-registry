@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "raccoon",
-  "type": "channel",
+  "type": "plugin",
   "name": "小浣熊（raccoon）",
   "description": "小浣熊渠道：cdp_capture 浏览器取 Cookie 登录（cookie xhx_token），OpenAI 兼容 SSE 透传，模型前缀 raccoon。",
   "author": "wild-work3",

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "zcode",
-  "type": "channel",
+  "type": "plugin",
   "name": "智谱 ZCode（z.ai）",
   "description": "智谱 ZCode（z.ai）渠道：device_poll 设备授权登录（zcode_jwt），Anthropic Messages 形态出入站转换，模型前缀 zcode。",
   "author": "wild-work3",
