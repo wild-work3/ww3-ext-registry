@@ -10,9 +10,9 @@
   "icon": "workbuddy",
   "color": "#2f6bff",
   "conformance": {
-    "pass": 44,
+    "pass": 50,
     "warn": 0,
-    "fail": 2,
+    "fail": 0,
     "mode": "offline",
     "at": "2026-11-30"
   },
