@@ -10,9 +10,9 @@
   "icon": "raccoon",
   "color": "#f5a623",
   "conformance": {
-    "pass": 43,
+    "pass": 49,
     "warn": 1,
-    "fail": 2,
+    "fail": 0,
     "mode": "offline",
     "at": "2026-11-30"
   },
