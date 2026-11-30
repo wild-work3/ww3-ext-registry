@@ -49,7 +49,7 @@ for f in "${FILES[@]}"; do
     if (.schema != 2) then bad("schema 必须为 2，实际 \(.schema // "缺失")")
     elif (.id // "") == "" then bad("缺 id")
     elif .id != $id then bad("id (\(.id)) 与文件名 (\($id)) 不符")
-    elif ((.type // "") | IN("channel","hook","main") | not) then bad("type 必须为 channel|hook|main，实际 \(.type // "缺失")")
+    elif ((.type // "plugin") | IN("plugin","main") | not) then bad("type 必须为 plugin|main（普通插件可省略），实际 \(.type // "缺失")")
     elif (.name // "") == "" then bad("缺 name")
     elif (.repo // "") == "" then bad("缺 repo")
     elif (.repo | test("^https://github\\.com/[^/]+/[^/]+$")) | not then bad("repo 必须是 https://github.com/<owner>/<repo>，实际 \(.repo)")
