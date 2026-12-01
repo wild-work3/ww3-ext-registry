@@ -10,11 +10,11 @@
   "icon": "lobsterai",
   "color": "#0e7490",
   "conformance": {
-    "pass": 44,
+    "pass": 47,
     "warn": 3,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:38:51Z",
+  "updated_at": "2026-12-01T14:34:55Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-windows-arm64.zip",
+      "sha256": "a021c83cb4d94ea5e39b6a0b36b55a166d2a1fe17e844db41024b13776de6df4",
+      "size": 2866242,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-windows-amd64.zip",
+      "sha256": "f1a6961a80b53be199c7184918eecba5821e19254197dff4ae8825e88e820294",
+      "size": 3210267,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-linux-arm64.zip",
+      "sha256": "1e698190f956249606e73faed4f208446c3a4d809921d664459d44149ddcb450",
+      "size": 2833881,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-linux-amd64.zip",
+      "sha256": "13ef91921b038549f85e18057dad66c95aaf918751420fe6f447c4facbad0d74",
+      "size": 3141366,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-darwin-arm64.zip",
+      "sha256": "9cc5cefd8c3a1651d39d1281f25aaa3d9dfa41581ef8fc79d9f3e7db473fa72f",
+      "size": 2921144,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "lobsterai-1.0.1-darwin-amd64.zip",
+      "sha256": "d68e47ca822d0285b2f03510bbc137629c60908c88f8ecbbbd93b2ee4f5b0b0c",
+      "size": 3177077,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "lobsterai-1.0.0-windows-arm64.zip",
