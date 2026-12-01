@@ -10,11 +10,11 @@
   "icon": "monkeycode",
   "color": "#7c5cff",
   "conformance": {
-    "pass": 45,
+    "pass": 48,
     "warn": 2,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:42:32Z",
+  "updated_at": "2026-12-01T14:33:41Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-windows-arm64.zip",
+      "sha256": "4890e2876003ca422e5a09b56e0f863c204894298c93bf0a69b9766a976cbe58",
+      "size": 2591029,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-windows-amd64.zip",
+      "sha256": "bb75aabd703fe151d3dcd86036b87ffa34a1861d79fdf61645cec1b17a9d03bb",
+      "size": 2914924,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-linux-arm64.zip",
+      "sha256": "1addc2e4d802f7ca1b0763805ff90e68eba696294077c2f949238f32624a684e",
+      "size": 2559215,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-linux-amd64.zip",
+      "sha256": "c2f77389bbdbbceba0d8aeb9644d719fa9e3b7d7b61897111827ea63d3cf3e90",
+      "size": 2848165,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-darwin-arm64.zip",
+      "sha256": "f7d47d7d056b87a683d4af26a116a34933ac5a1b95ea83f641bf0fa19e4e5879",
+      "size": 2638467,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "monkeycode-1.0.1-darwin-amd64.zip",
+      "sha256": "2441c163af16e5a81dd5d34b9b2f2dfadb835456bd3c3df9d5381b917dcb65bd",
+      "size": 2874886,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "monkeycode-1.0.0-windows-arm64.zip",
