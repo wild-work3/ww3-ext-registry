@@ -10,11 +10,11 @@
   "icon": "oczen",
   "color": "#6c7cff",
   "conformance": {
-    "pass": 46,
+    "pass": 49,
     "warn": 0,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:42:41Z",
+  "updated_at": "2026-12-01T14:33:28Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-windows-arm64.zip",
+      "sha256": "267a4141454c6f4bc9db07610d20a437ca0465c6e957b204f851a08aa8107fca",
+      "size": 2642232,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-windows-amd64.zip",
+      "sha256": "5ced66e3290915a38d6067ece1e6851ea9fba0ac26b6f78d383a0cc39cc3b115",
+      "size": 2969124,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-linux-arm64.zip",
+      "sha256": "86cc50ff5524baa5b280a5d0884262befa3862068a715d047864670046b15512",
+      "size": 2611685,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-linux-amd64.zip",
+      "sha256": "ac73e56290c24b09bf2032ceca0e1559c8985c0e91f4b8e109a51e1ca5c13d32",
+      "size": 2903757,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-darwin-arm64.zip",
+      "sha256": "1d7a0c552cf3a466f6674c8d5fc88d9b61e10b76dfc985f373a3835eb67f1a0c",
+      "size": 2691196,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "oczen-1.0.1-darwin-amd64.zip",
+      "sha256": "3dc8069424f92b0b18e63ba08bf942500f3e2317340fa1b2ab4538d7e5933eb5",
+      "size": 2929421,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "oczen-1.0.0-windows-arm64.zip",
