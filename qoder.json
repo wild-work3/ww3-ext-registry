@@ -10,11 +10,11 @@
   "icon": "qoder",
   "color": "#7c3aed",
   "conformance": {
-    "pass": 46,
+    "pass": 49,
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:43:00Z",
+  "updated_at": "2026-12-01T14:35:18Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-windows-arm64.zip",
+      "sha256": "043b3873442befe463db2c72219cfe29798075b0ac626a47db13048633b9dac0",
+      "size": 2683711,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-windows-amd64.zip",
+      "sha256": "599a64650c7d671a7a23cf9fe280dbe630dca602db897bfc0aa8fb0225f90cec",
+      "size": 3017842,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-linux-arm64.zip",
+      "sha256": "57747c78c80b978fbd575628ddfbebf355aa455b3720d3e472171b45211b5525",
+      "size": 2649155,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-linux-amd64.zip",
+      "sha256": "0239f82c31541b15f34761c73e84a5af2d24a7d744aa1b8248038f0030f80ea5",
+      "size": 2946876,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-darwin-arm64.zip",
+      "sha256": "6b5a1092c60d5e62a31bfa51e505878296497aa9ab7c4401781ebf15374c5c9e",
+      "size": 2736217,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "qoder-1.0.1-darwin-amd64.zip",
+      "sha256": "2be906b89c6a440720e7e48bfc929e9435a287bbc768d4f55806e6f5f732889f",
+      "size": 2978843,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "qoder-1.0.0-windows-arm64.zip",
