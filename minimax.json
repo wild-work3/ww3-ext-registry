@@ -10,11 +10,11 @@
   "icon": "minimax",
   "color": "#e8392e",
   "conformance": {
-    "pass": 45,
+    "pass": 48,
     "warn": 2,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:42:47Z",
+  "updated_at": "2026-12-01T14:34:11Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-windows-arm64.zip",
+      "sha256": "173eb54df06098551d38276ea41569f8e5cf212224a53a2665b298447d3d7bd7",
+      "size": 2576996,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-windows-amd64.zip",
+      "sha256": "b1bff746e154e574bdd1ed58af6b43ac80d98f08d8d0ca5dae685459d02b666c",
+      "size": 2897521,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-linux-arm64.zip",
+      "sha256": "07a22609162bcb9531622865b664027a45380a09fd4de2de715a397aee816937",
+      "size": 2545624,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-linux-amd64.zip",
+      "sha256": "584c5cc03ed30b29c00028cb766c4a696d52e563299f020981b1a14af1064754",
+      "size": 2832448,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-darwin-arm64.zip",
+      "sha256": "7164a1fa799e90710362b41a5724016f25c87ffd7a49d0e0a5b0ef5f7930ee72",
+      "size": 2626340,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "minimax-1.0.1-darwin-amd64.zip",
+      "sha256": "28898e942ffb75ef032a725f5fad67671f08f4f5dc8dc30b01a80216688bae40",
+      "size": 2858455,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "minimax-1.0.0-windows-arm64.zip",
