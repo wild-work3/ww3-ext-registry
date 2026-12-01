@@ -10,11 +10,11 @@
   "icon": "trae",
   "color": "#1E90FF",
   "conformance": {
-    "pass": 45,
+    "pass": 48,
     "warn": 2,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:43:22Z",
+  "updated_at": "2026-12-01T14:34:17Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-windows-arm64.zip",
+      "sha256": "8027e7df9eac1785a532aff7815940d2aa55ca1600667932b9f7b6ec8e018f1f",
+      "size": 2734372,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-windows-amd64.zip",
+      "sha256": "b020a5e1d4730004c9297d82406056b5b04949cda588d1ce1f4ea600bb327c4e",
+      "size": 3071100,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-linux-arm64.zip",
+      "sha256": "5f4d6039d5a7e4f94301c011fcb49120c7fdae45914eb5ec164e12c3bb232d43",
+      "size": 2703087,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-linux-amd64.zip",
+      "sha256": "8c55ec42a627b646ddfe80e93fee86d0462b0509e45910865040d90771b7a713",
+      "size": 3003477,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-darwin-arm64.zip",
+      "sha256": "bb727ae30f2cff1f84a060ae83a04a6f2b6dbcb2e7547c3ca4ba8a1b3b6df0e7",
+      "size": 2785666,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "traework-1.0.1-darwin-amd64.zip",
+      "sha256": "04d22e3becd7929ebe27950524a215e4f395ca707a171cbe9d195913f9f89ecf",
+      "size": 3032390,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "traework-1.0.0-windows-arm64.zip",
