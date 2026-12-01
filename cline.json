@@ -10,11 +10,11 @@
   "icon": "cline",
   "color": "#00b0ff",
   "conformance": {
-    "pass": 45,
+    "pass": 48,
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -39,8 +39,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:30:31Z",
+  "updated_at": "2026-12-01T14:35:39Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-windows-arm64.zip",
+      "sha256": "b6dc51713c21490cc83032f5271da0159992f030b35788a9f7c6435f4a2691c0",
+      "size": 2651399,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-windows-amd64.zip",
+      "sha256": "e2e03c0a4f01ebfa1422db62e56aef13c83a8a9e2f528647325991a758a3ba6a",
+      "size": 2979176,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-linux-arm64.zip",
+      "sha256": "426ab437fa797e20ae0a13bbd038243368f7fcd791d3098c6811e51800c19f90",
+      "size": 2621055,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-linux-amd64.zip",
+      "sha256": "f3254fc775ef10b94aa8db84ea29a5110a8ef12ed2f0028dd812ef53d5422e35",
+      "size": 2911095,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-darwin-arm64.zip",
+      "sha256": "6f1097a2baa3636df216568178c3cb99f3aea94541327ff2a5aa07905cf0d77d",
+      "size": 2699693,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "cline-1.0.2-darwin-amd64.zip",
+      "sha256": "c0fcd0a2f65404ba9fe71e11c4bfed1665e68513212b32ef0c12fda8483e9cce",
+      "size": 2938955,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "cline-1.0.0-windows-arm64.zip",
