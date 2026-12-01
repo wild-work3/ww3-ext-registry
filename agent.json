@@ -1,0 +1,104 @@
+{
+  "schema": 2,
+  "id": "agent",
+  "name": "Agent 拦截器",
+  "description": "思考链死循环守卫（命中即中断生成）+ 工具总线仪表盘（工具开关与调用台账）。",
+  "author": "wild-work3",
+  "repo": "https://github.com/wild-work3/wild-work3",
+  "status": "verified",
+  "icon": "hook",
+  "color": "#faad14",
+  "capabilities": {
+    "control": [
+      "config.schema",
+      "config.get",
+      "guard.check",
+      "ping",
+      "health.check"
+    ],
+    "conversation": [
+      "hook.stream"
+    ]
+  },
+  "updated_at": "2026-12-01T15:00:00Z",
+  "versions": [
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-windows-amd64.zip",
+      "sha256": "5c3fdf6f62767e98f7a201371d0a0be243ed7067f42aef5cb7d7007fc90d0676",
+      "size": 2899474,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    },
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-windows-arm64.zip",
+      "sha256": "f311f5a51581591b3e95a326b421cfe86639d947d1515b80bd86714d8c92f7e1",
+      "size": 2579896,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    },
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-linux-amd64.zip",
+      "sha256": "5dac3cc28af32d1dfebfe322b909355d817e4674a5836783d95dfed30e98029f",
+      "size": 2843253,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    },
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-linux-arm64.zip",
+      "sha256": "57fa23625a907724fac6dc35b24b30eced89893a65d70f8685c78a7b200c5f8f",
+      "size": 2555541,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    },
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-darwin-amd64.zip",
+      "sha256": "e015feb7bf7463bfacd67af26d455050ecc6f81c4afa2395298aa542cfb68330",
+      "size": 2861606,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    },
+    {
+      "version": "0.9.1",
+      "file": "agent-0.9.1-darwin-arm64.zip",
+      "sha256": "6a8d4741f99a6055b60e083ac8a9ded0b4ec0cb736470b4074db2d6aa76c20ec",
+      "size": 2631180,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "changelog": "随主程序 v0.9.1 发布"
+    }
+  ]
+}

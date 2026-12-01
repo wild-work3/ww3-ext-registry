@@ -1,28 +1,27 @@
 {
   "schema": 2,
   "id": "custom-api",
-  "type": "plugin",
   "name": "自定义模型",
-  "description": "自定义 OpenAI 兼容 API 端点（API Key 认证）",
+  "description": "OpenAI 兼容自定义渠道（任意 base_url + api_key，多实例）。",
   "author": "wild-work3",
   "repo": "https://github.com/wild-work3/wild-work3",
   "status": "verified",
-  "icon": "custom",
-  "color": "#7c8cf8",
-  "conformance": {
-    "pass": 43,
-    "warn": 0,
-    "fail": 0,
-    "mode": "offline",
-    "at": "2026-11-09"
-  },
+  "icon": "plug",
+  "color": "#10b981",
   "capabilities": {
     "control": [
       "models.list",
+      "config.schema",
       "config.get",
       "config.set",
-      "config.schema",
+      "auth.methods",
+      "auth.begin",
+      "auth.status",
+      "auth.finish",
+      "auth.cancel",
       "accounts.list",
+      "accounts.resource_detail",
+      "accounts.refresh",
       "credits.get",
       "stats.get",
       "health.check",
@@ -32,23 +31,20 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-05T18:00:00Z",
+  "updated_at": "2026-12-01T15:00:00Z",
   "versions": [
     {
-      "version": "1.0.0",
-      "file": "custom-api-1.0.0-windows-amd64.zip",
-      "sha256": "6c421c5a45338f8ce756364b59986fd027700aa96a94e06282e3a5492f747abd",
-      "size": 2847394,
+      "version": "0.9.1",
+      "file": "custom-api-0.9.1-windows-amd64.zip",
+      "sha256": "884bfa98e226436db79e6ef781219f3bf4954129b4274b1f67d46ee758a51966",
+      "size": 2876252,
       "os": "windows",
       "arch": "amd64",
       "protocol": {
         "min": 1,
         "max": 1
       },
-      "gateway": {
-        "min": "1.0.0"
-      },
-      "changelog": "首个版本"
+      "changelog": "随主程序 v0.9.1 发布"
     }
   ]
 }
