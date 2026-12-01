@@ -10,11 +10,11 @@
   "icon": "officeace",
   "color": "#c7000b",
   "conformance": {
-    "pass": 44,
+    "pass": 47,
     "warn": 3,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:42:59Z",
+  "updated_at": "2026-12-01T14:34:43Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-windows-arm64.zip",
+      "sha256": "b7924e9170cf189364ff3462aa769612d1062dd85247e7d30a6d5824efc46abc",
+      "size": 2706871,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-windows-amd64.zip",
+      "sha256": "72223c21ed0f67b233ddf414eb168d18ddebb10a0f60bfebb85a0590bb22e780",
+      "size": 3043160,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-linux-arm64.zip",
+      "sha256": "a769cde7231b1beadade11f11f8bdd6edec43da0a251c05231522eb21cb0fe8a",
+      "size": 2677351,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-linux-amd64.zip",
+      "sha256": "551d93c50d9446f366fa1bfe2220ea72be8c1aec388400466ebe239ddad8e166",
+      "size": 2975944,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-darwin-arm64.zip",
+      "sha256": "f7eeac93b2091b904c0b3c6f0252870822e548fc32af74433cb2fc516e280a59",
+      "size": 2758261,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "officeace-1.0.1-darwin-amd64.zip",
+      "sha256": "6d698880ff0455d63706367c6f465319112f1918322fcde80dec0519a7429243",
+      "size": 3004192,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "officeace-1.0.0-windows-arm64.zip",
