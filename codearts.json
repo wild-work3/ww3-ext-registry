@@ -10,11 +10,11 @@
   "icon": "codearts",
   "color": "#c7000b",
   "conformance": {
-    "pass": 46,
+    "pass": 49,
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:37:00Z",
+  "updated_at": "2026-12-01T14:33:59Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-windows-arm64.zip",
+      "sha256": "5439ad1267a5b6831a2a61ce90b20f8d728f8006600a3d00ad8f82d66c8cda39",
+      "size": 2907504,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-windows-amd64.zip",
+      "sha256": "1881702026158230cd58a835c1f4874b9ec6920ea781784f3e6408328a3472b3",
+      "size": 3265640,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-linux-arm64.zip",
+      "sha256": "7a4e41d699247050d069ff6a6283372ce9213e6ae22364f76a561e9924501a1e",
+      "size": 2877083,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-linux-amd64.zip",
+      "sha256": "1383091ce2003ade3c1a3d865c4a798f82a0c7887f91b24ee9301c55fbb879a3",
+      "size": 3197744,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-darwin-arm64.zip",
+      "sha256": "6428f0388cbae72a9e2282709869ed2af40249e0b2d21f6f64932e1eb1b3ec0e",
+      "size": 2966071,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "codearts-1.0.1-darwin-amd64.zip",
+      "sha256": "3c50e9ecc4bc28b9f149b949f572cb332390c75157c11619a8ed6b838191a7e3",
+      "size": 3228117,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "codearts-1.0.0-windows-arm64.zip",
