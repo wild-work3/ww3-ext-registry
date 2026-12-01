@@ -10,11 +10,11 @@
   "icon": "zcode",
   "color": "#3b82f6",
   "conformance": {
-    "pass": 44,
+    "pass": 47,
     "warn": 2,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -39,8 +39,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:43:50Z",
+  "updated_at": "2026-12-01T14:34:08Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-windows-arm64.zip",
+      "sha256": "32f7f4924c7dccbf1ed77d44bc9150b771d080f90478cd9eb63f448ce8719fdf",
+      "size": 2593176,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-windows-amd64.zip",
+      "sha256": "2bd746e67da81f1bda21de64078bd0d4cb0205a060ad65eb967f7f3f66fc67b9",
+      "size": 2913765,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-linux-arm64.zip",
+      "sha256": "079fcabfcfe4363352bf4827ed59d8c2652077fe1309a8b33829f982bea8aa02",
+      "size": 2563362,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-linux-amd64.zip",
+      "sha256": "0bec10f05de739cce3c5db376f68a89ed24e97f991dd3c58b01fdf1473c4d7a6",
+      "size": 2849590,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-darwin-arm64.zip",
+      "sha256": "16924f9329bcc5fd8cfddc0c328b744c0e72934b088ee785fb3a623f2b289540",
+      "size": 2643654,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "zcode-1.0.1-darwin-amd64.zip",
+      "sha256": "0b110b08d64040be17494b49140b468a6d2498ce8bf199a9b11d41c63c679670",
+      "size": 2874798,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "zcode-1.0.0-windows-arm64.zip",

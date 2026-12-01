@@ -10,11 +10,11 @@
   "icon": "kilo",
   "color": "#6c5ce7",
   "conformance": {
-    "pass": 46,
+    "pass": 49,
     "warn": 0,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -35,8 +35,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:38:24Z",
+  "updated_at": "2026-12-01T14:32:57Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-windows-arm64.zip",
+      "sha256": "c620194477ecd1a546fbc3aeea255543386018531f882f75f2ad336a44ee2b1c",
+      "size": 2509271,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-windows-amd64.zip",
+      "sha256": "5135e6255412dfb06f6c7cb4dbb7d438bbc5f215517b884578b7260da14d61c1",
+      "size": 2817303,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-linux-arm64.zip",
+      "sha256": "add030b5646b6024c96a9a0d995bda8fc7e26f8f6a821543099364afa1b9f230",
+      "size": 2479208,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-linux-amd64.zip",
+      "sha256": "42747c85c4829be0b54da3f4f30b94db0bbe6974a55ee1dbe9cf4d7f8baa3156",
+      "size": 2755394,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-darwin-arm64.zip",
+      "sha256": "9cd4711f12d99ebfc2453a4c4782326e0a4bfe5cd82e0478c9d76db38b3871b9",
+      "size": 2554180,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "kilo-1.0.1-darwin-amd64.zip",
+      "sha256": "e95a7470e57d09b439d18eb647ccd96461cfbeaf0e7aaec4f3da66417487cca7",
+      "size": 2778787,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "kilo-1.0.0-windows-arm64.zip",
