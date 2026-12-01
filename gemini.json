@@ -10,11 +10,11 @@
   "icon": "gemini",
   "color": "#4285f4",
   "conformance": {
-    "pass": 45,
+    "pass": 48,
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-01"
   },
   "capabilities": {
     "control": [
@@ -39,8 +39,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T11:37:31Z",
+  "updated_at": "2026-12-01T14:33:15Z",
   "versions": [
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-windows-arm64.zip",
+      "sha256": "86ffe8203c5ced70609874379afb34baa57202e6770220ca78254b698d06b7a3",
+      "size": 2879694,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-windows-amd64.zip",
+      "sha256": "a17396545bb297f4b74c47d94b02843a9c63f3cac1a4d9b23aa2d23b50d0dae1",
+      "size": 3232242,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-linux-arm64.zip",
+      "sha256": "72fb85ff22d3a12381f02812d13227d210c07b610f73179bac3a003f9486e615",
+      "size": 2850110,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-linux-amd64.zip",
+      "sha256": "56c5a7ab3b87777a97699fb1e559f76f686cbfb5af4f86d7c96a6d770be0ab1c",
+      "size": 3160866,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-darwin-arm64.zip",
+      "sha256": "eb23932ffb9c80e2cf980883999021ce1e1d89f0df9ebaf849cac9738f04a942",
+      "size": 2940370,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.1",
+      "file": "gemini-1.0.1-darwin-amd64.zip",
+      "sha256": "99a67c182efdac79b2d7620095265cf73deb7b5a89192377031c560400c42e57",
+      "size": 3197621,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.0",
       "file": "gemini-1.0.0-windows-arm64.zip",
