@@ -57,7 +57,7 @@
 **没有 `latest` 字段**：最新版由客户端按 `os`/`arch` 过滤后取 semver 最大者。
 **没有 `asset` / `tag` / `url`**：包在哪由客户端按 `repo` + `version` 去发布页自己找。
 
-`type: main` 特殊：`versions[]` 描述的是 **`main.zip`**（`ww3-core.exe` + `custom-api-ext.exe` + `loopguard-hook.exe`），
+`type: main` 特殊：`versions[]` 描述的是 **`main.zip`**（`ww3-core.exe` + `custom-api-ext.exe` + `agent-hook.exe`），
 另有一个 `gateway` 对象只做展示——gateway **不自动更新**，只提示手动替换。
 
 ## 3. 客户端怎么用
