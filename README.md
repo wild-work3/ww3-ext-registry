@@ -6,11 +6,12 @@
 契约权威：[`docs/PLUGIN_REGISTRY.md`](https://github.com/wild-work3/wild-work3/blob/main/docs/PLUGIN_REGISTRY.md)（v2，W3-48）。
 本 README 只是人读摘要，**以契约文档为准**。
 
-> **当前状态**：本仓已上线（默认分支 `main`，`validate` workflow 通过），21 个注册文件 = 20 插件 + `main.json`。
-> **首个真实可安装包已上线**：`workbuddy`（来自 `wild-work3/ww3-workbuddy-ext` 的 `v1.0.0` release），
-> 由插件仓的 release workflow 自动生成条目并提 PR #1，review 后 squash 合并。
-> 其余 19 个插件仓与 release 包尚未发布（`wild-work3/wild-work3` 也无 tag/release），所以这些条目现在**可见但装不上**
-> （下载 fail closed，报「atom feed 里没有可识别的 tag」）。这是“先验通道、后补包”的中间态，不是缺陷。
+> **当前状态（2026-12-02）**：本仓已上线（默认分支 `main`，`validate` workflow 通过，分支保护已开：必须 PR + `validate` 绿），
+> 21 个注册文件 = 20 插件 + `main.json`。
+> **全部条目的包都已发布**：21 个插件仓（`ww3-workbuddy-ext`、`ww3-qoder-ext`…`ww3-chatglm-cli`/`ww3-chatgpt-cli`）各自六平台 release 就位，
+> 主程序走 `wild-work3` 仓的 `v0.9.1` release（`main.zip` + 两个官方样板包）。
+> `versions[].file` 与上游资产名已全量核对（2026-12-02，缺包 0），商店条目**现在都能装**。
+> 条目由各插件仓的 release workflow 自动生成并提 PR（首个样本 PR #1 → 现已有 #40 以后多轮合并）。
 
 ---
 
