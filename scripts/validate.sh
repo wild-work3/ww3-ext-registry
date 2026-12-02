@@ -67,16 +67,18 @@ for f in "${FILES[@]}"; do
     [ -z "$err" ] || { fail "$f: $err"; continue; }
   fi
 
-  # versions[] 每条：version + file（纯文件名 .zip）+ sha256(64hex) + os/arch
+  # versions[] 每条：version + file（纯文件名，裸二进制或 .zip）+ sha256(64hex) + os/arch
+  # file 形态与 gateway 安装器保持一致（registry.checkFileName）：单文件插件是裸二进制
+  # （<id>-<ver>-<os>-<arch>[.exe]，Linux/macOS 无后缀），多文件/解释器插件才是 .zip。
   err=$("$JQ" -r '
     [ .versions[] | select(
         ((.version // "") == "")
         or ((.file // "") == "")
-        or (((.file // "") | test("^[^/]+[.]zip$")) | not)
+        or (((.file // "") | test("^[^/\\\\]+([.](zip|exe|bat|cmd|sh))?$")) | not)
         or (((.sha256 // "") | test("^[0-9a-f]{64}$")) | not)
         or ((.os // "") == "")
         or ((.arch // "") == "")
-      ) | "版本条目不合法：\(.version // "?")（file 必填、不能带路径、必须 .zip；sha256 需 64 位小写十六进制）" ] | .[0] // empty' "$f" 2>&1)
+      ) | "版本条目不合法：\(.version // "?")（file 必填、不能带路径、裸二进制或 .zip；sha256 需 64 位小写十六进制）" ] | .[0] // empty' "$f" 2>&1)
   [ -z "$err" ] || { fail "$f: $err"; continue; }
 
   # 同一版本号可以为 6 个平台各出一条，故去重键是 version+os+arch 复合键（W3-55）
