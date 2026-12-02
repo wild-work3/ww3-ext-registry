@@ -100,5 +100,12 @@
       },
       "changelog": "随主程序 v0.9.1 发布"
     }
-  ]
+  ],
+  "conformance": {
+    "pass": 40,
+    "warn": 0,
+    "fail": 0,
+    "mode": "offline",
+    "at": "2026-12-02"
+  }
 }
