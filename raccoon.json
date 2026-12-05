@@ -10,38 +10,86 @@
   "icon": "raccoon",
   "color": "#f5a623",
   "conformance": {
-    "pass": 49,
-    "warn": 1,
-    "fail": 0,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
-  "capabilities": {
-    "control": [
-      "models.list",
-      "config.schema",
-      "config.get",
-      "config.set",
-      "auth.methods",
-      "auth.begin",
-      "auth.status",
-      "auth.finish",
-      "auth.cancel",
-      "accounts.list",
-      "accounts.resource_detail",
-      "accounts.refresh",
-      "accounts.checkin",
-      "credits.get",
-      "stats.get",
-      "health.check",
-      "ping"
-    ],
-    "conversation": [
-      "chat.generate"
-    ]
-  },
-  "updated_at": "2026-12-01T15:25:05Z",
+  "updated_at": "2026-12-05T15:56:43Z",
   "versions": [
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-windows-arm64.exe",
+      "sha256": "a3d78563b3c2dea01bced91114b7779db80b7c6296a1113c46fcb61be893bf8a",
+      "size": 6524416,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-windows-amd64.exe",
+      "sha256": "6462e555fe1ed15ca39ec2475ea326af6e90ccd76c0800d64354c4a82bdac5eb",
+      "size": 7186432,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-linux-arm64",
+      "sha256": "289246bcfe705eca068f43b8046f36a268ff41a0facf6a3cd8bfb3bcc781088d",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-linux-amd64",
+      "sha256": "4b0d7c04469c8881c86d17fc6e869073d9ef8a862f83d7583dc925fe405fc59b",
+      "size": 6967458,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-darwin-arm64",
+      "sha256": "d17c3a11c0e78e26fb02e7e8424e6b7d7076115bcdc66e9da62adafa47c6d786",
+      "size": 6580418,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "raccoon-1.0.3-darwin-amd64",
+      "sha256": "e4cd8105d1e7ae1fabe164b0041f25c10454a8922e7d6383b205d4439a0399cd",
+      "size": 7090896,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.2",
       "file": "raccoon-1.0.2-windows-arm64.zip",
