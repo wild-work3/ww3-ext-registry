@@ -10,11 +10,11 @@
   "icon": "glm",
   "color": "#3b6ef6",
   "conformance": {
-    "pass": 55,
+    "pass": 75,
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -25,7 +25,7 @@
       "accounts.list",
       "accounts.remove",
       "accounts.refresh",
-      "accounts.checkin",
+      "rewards.claim",
       "accounts.resource_detail",
       "credits.get",
       "auth.methods",
@@ -34,8 +34,11 @@
       "auth.finish",
       "auth.cancel",
       "images.generate",
-      "systemone.decide",
       "stats.get",
+      "conv.list",
+      "conv.history",
+      "conv.rename",
+      "conv.delete",
       "health.check",
       "ping"
     ],
@@ -43,8 +46,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-11-10T12:03:44Z",
+  "updated_at": "2026-12-05T15:54:01Z",
   "versions": [
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-windows-arm64.exe",
+      "sha256": "157702a54612dd7cde5ad4fce23c83b1a8cfb9a0854a0563605256652ad4ff49",
+      "size": 7908352,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-windows-amd64.exe",
+      "sha256": "fdbb42cb27210f8814f56fdcbc1fe0cf5a3646d1052328201d05f274ac5ca9bc",
+      "size": 8706560,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-linux-arm64",
+      "sha256": "006abc95863b141d63404cea8adc7f2949128a71a47c9bc9dbe312790afb65b4",
+      "size": 7864482,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-linux-amd64",
+      "sha256": "7618dee793c6148caa69942a72a32851146419d9fac36f86ffba99779c679fce",
+      "size": 8450210,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-darwin-arm64",
+      "sha256": "776ec6885618432cad4c2f166b2133281af376ccd923df0bdf684b29271a6755",
+      "size": 7986274,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "glm-2.0.2-darwin-amd64",
+      "sha256": "d9e3dd5e3a0aaa1b8d21f38ccad672ffb03ff4014e330e8f05cc68e2bd497162",
+      "size": 8608752,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "2.0.0",
       "file": "glm-2.0.0-windows-arm64.zip",
