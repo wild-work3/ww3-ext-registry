@@ -14,7 +14,7 @@
     "warn": 2,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -30,7 +30,7 @@
       "accounts.list",
       "accounts.resource_detail",
       "accounts.refresh",
-      "accounts.checkin",
+      "rewards.claim",
       "credits.get",
       "stats.get",
       "health.check",
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-12-01T14:33:41Z",
+  "updated_at": "2026-12-05T15:55:20Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-windows-arm64.exe",
+      "sha256": "731a7e45298a03ce5b0e275a38c72ba6c87c834159b0845b0e45002a258c6230",
+      "size": 6556160,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-windows-amd64.exe",
+      "sha256": "4ec32b769fd7defe8a7588a8436c805b238f12d9a5a0aebc6076fe138de3b7e6",
+      "size": 7221760,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-linux-arm64",
+      "sha256": "b9ad0bc5ea085c84a3ed87911b6d7446c940163b9c55ef5f1c796a95b5495208",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-linux-amd64",
+      "sha256": "bfd5e484e8f4428cfdc3e4efbca1bc53efa6680fb220102a280621024d441dcc",
+      "size": 7012514,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-darwin-arm64",
+      "sha256": "036737d703034da1efa4c8cc438b0713e45beae0c75780144586a8bf2c05c3e1",
+      "size": 6629634,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "monkeycode-1.0.2-darwin-amd64",
+      "sha256": "617b0f6e6aa2fcb60278266ec3401737dac1abf6bea06bcf932c465bd9363045",
+      "size": 7139776,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.1",
       "file": "monkeycode-1.0.1-windows-arm64.zip",
