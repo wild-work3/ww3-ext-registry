@@ -14,7 +14,7 @@
     "warn": 0,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -30,7 +30,7 @@
       "accounts.list",
       "accounts.resource_detail",
       "accounts.refresh",
-      "accounts.checkin",
+      "rewards.claim",
       "credits.get",
       "stats.get",
       "health.check",
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-12-01T15:25:11Z",
+  "updated_at": "2026-12-05T15:58:26Z",
   "versions": [
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-windows-arm64.exe",
+      "sha256": "976c3efd007ff7a7aefe6a1f95cefb11ea9f8d0da73258e5a085e710df618b65",
+      "size": 6525952,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-windows-amd64.exe",
+      "sha256": "4e375d1fefea6e35c0c183e77c7912f11e7287efa89dadf0de96ab6d74962b4b",
+      "size": 7194624,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-linux-arm64",
+      "sha256": "bfa6d964f9252cad27550f429dc1954cfa76d4af141edb555a7ad8a021fe4a1d",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-linux-amd64",
+      "sha256": "91ede481d65436375c4d95dcc96a2670d4c6b7d89844216797e249ef4e53f398",
+      "size": 6992034,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-darwin-arm64",
+      "sha256": "fea0c74ff1118799d367883d77bb4e84a27058d6768e71a7bcd3aa1d16d5b979",
+      "size": 6596866,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "workbuddy-1.0.3-darwin-amd64",
+      "sha256": "8750975c7ad50bf65c009b0aaba6e62a4a9263e1d3877b46d48806661c1ddd4d",
+      "size": 7115408,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.2",
       "file": "workbuddy-1.0.2-windows-arm64.zip",
