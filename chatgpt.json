@@ -10,36 +10,86 @@
   "icon": "chatgpt",
   "color": "#10a37f",
   "conformance": {
-    "pass": 52,
-    "warn": 1,
-    "fail": 0,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
     "mode": "offline",
-    "at": "2026-11-10"
+    "at": "2026-12-05"
   },
-  "capabilities": {
-    "control": [
-      "models.list",
-      "config.schema",
-      "accounts.list",
-      "accounts.remove",
-      "accounts.resource_detail",
-      "accounts.refresh",
-      "auth.methods",
-      "auth.begin",
-      "auth.status",
-      "auth.finish",
-      "auth.cancel",
-      "images.generate",
-      "stats.get",
-      "health.check",
-      "ping"
-    ],
-    "conversation": [
-      "chat.generate"
-    ]
-  },
-  "updated_at": "2026-11-10T12:10:43Z",
+  "updated_at": "2026-12-05T15:52:52Z",
   "versions": [
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-windows-arm64.exe",
+      "sha256": "5b0ab318afa1f196ffe80df1e7d73848499d388fe9d45cd126e66f7760581fa9",
+      "size": 13689344,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-windows-amd64.exe",
+      "sha256": "75b5b1c8a2056696abf35fffd3d3076cd647bb3c3082f3f4bb62945e5148258b",
+      "size": 14920192,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-linux-arm64",
+      "sha256": "e12c51ce8637284db62e704d3816ff0e7779ee1434d84e0d3b7d3c78639c0b15",
+      "size": 13631648,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-linux-amd64",
+      "sha256": "d4a0403b6cbf998b7765d6da04adbab30863145b245128ff73edef363144830a",
+      "size": 14590112,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-darwin-arm64",
+      "sha256": "a3e001ee90e08536cc7222bc3d980cec26c65f9c942e7f602c7646a9c10e5f06",
+      "size": 13956082,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "2.0.2",
+      "file": "chatgpt-2.0.2-darwin-amd64",
+      "sha256": "34625256feccc8d217a688948b6cae2d228d8338191514b656ce6b3a8f91820c",
+      "size": 14917184,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "2.0.0",
       "file": "chatgpt-2.0.0-windows-arm64.zip",
