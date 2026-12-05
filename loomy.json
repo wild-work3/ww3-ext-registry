@@ -14,7 +14,7 @@
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -30,7 +30,7 @@
       "accounts.list",
       "accounts.resource_detail",
       "accounts.refresh",
-      "accounts.checkin",
+      "rewards.claim",
       "credits.get",
       "stats.get",
       "health.check",
@@ -40,8 +40,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-12-01T14:35:07Z",
+  "updated_at": "2026-12-05T15:57:01Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-windows-arm64.exe",
+      "sha256": "6e578f6a8da2928e1950457ec038db36fab4852acd710a47be1ffc7e886846fc",
+      "size": 6537728,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-windows-amd64.exe",
+      "sha256": "bc0fddcc141233112618ce4f64a32e7f8a3efa60ed8d33ab11c319fd3121fb0f",
+      "size": 7201792,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-linux-arm64",
+      "sha256": "ec1e969a8d94cce575f42848dab88adaf4ceae98859fd92b82cbf7ba3167235b",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-linux-amd64",
+      "sha256": "c0483c58c1cea8ad1d2e61384081ab3c44e49d5d0dac218aa8714ad28f3f4c1a",
+      "size": 6992034,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-darwin-arm64",
+      "sha256": "0291a1e91877bd3970ea966b636d52ccee528eedb96a896a2ccc1260ad764e5f",
+      "size": 6596978,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "loomy-1.0.2-darwin-amd64",
+      "sha256": "f92bb293cdf0c7bb86d820649e1f61d39225c354547c6ce99c5eb2807f4043b9",
+      "size": 7119632,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.1",
       "file": "loomy-1.0.1-windows-arm64.zip",
