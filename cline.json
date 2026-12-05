@@ -14,7 +14,7 @@
     "warn": 1,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -39,8 +39,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-12-01T14:35:39Z",
+  "updated_at": "2026-12-05T15:55:42Z",
   "versions": [
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-windows-arm64.exe",
+      "sha256": "a6d9626e86af3dc376f411119fb80ee37f1a4a13d11b5230b6550acb89e2b6da",
+      "size": 6513152,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-windows-amd64.exe",
+      "sha256": "9d2d81c96d88ae4b5d7b4adf518138e56a2c45ca78bd25f3ccb8ffa026058bbd",
+      "size": 7171072,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-linux-arm64",
+      "sha256": "fecc6f5b98a8aa5dfe293e5002b3543072a21e9afb17e6597d4c166e138ef0be",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-linux-amd64",
+      "sha256": "8bb3ac6d4ed58a87156248f8688cebafcdcf686deed350e011e7f7e4de78c894",
+      "size": 6963362,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-darwin-arm64",
+      "sha256": "e58057ec8c3c875b6efb54a84361229c663d33f70dda97b84a265787d6d610e9",
+      "size": 6580594,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "cline-1.0.3-darwin-amd64",
+      "sha256": "86c3dc664212c80dc24402090977e908097ae542d0d8e8c1da8fd837a4d94555",
+      "size": 7091072,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.2",
       "file": "cline-1.0.2-windows-arm64.zip",
