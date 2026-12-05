@@ -10,38 +10,86 @@
   "icon": "officeace",
   "color": "#c7000b",
   "conformance": {
-    "pass": 47,
-    "warn": 3,
-    "fail": 0,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
-  "capabilities": {
-    "control": [
-      "models.list",
-      "config.schema",
-      "config.get",
-      "config.set",
-      "auth.methods",
-      "auth.begin",
-      "auth.status",
-      "auth.finish",
-      "auth.cancel",
-      "accounts.list",
-      "accounts.resource_detail",
-      "accounts.refresh",
-      "accounts.checkin",
-      "credits.get",
-      "stats.get",
-      "health.check",
-      "ping"
-    ],
-    "conversation": [
-      "chat.generate"
-    ]
-  },
-  "updated_at": "2026-12-01T14:34:43Z",
+  "updated_at": "2026-12-05T15:57:14Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-windows-arm64.exe",
+      "sha256": "457611c51086b09a821c4063f4d5f5e2700696f26d17e339dbf28a048209d017",
+      "size": 6685696,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-windows-amd64.exe",
+      "sha256": "0853c691254a79ed6bb4b986ea2325e31fdd06912b08de7443e4ce8d2d5b2be3",
+      "size": 7368192,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-linux-arm64",
+      "sha256": "64ea169e04d3344bca7f07e16e8ff10826775e69a75568e97bf5d1a1d075a82f",
+      "size": 6619298,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-linux-amd64",
+      "sha256": "03d1673711b788512a1479d91523bedb81940379cee8918c35c6e0a0b4c536b6",
+      "size": 7159970,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-darwin-arm64",
+      "sha256": "9c967baef4c19f946d09fdb2b2069d66a494c20650e19a6adb52faa8e22ff4c0",
+      "size": 6748082,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "officeace-1.0.2-darwin-amd64",
+      "sha256": "30e7edbd366df965cfafe8342acb812a7c32817d39337350d543bee58f949cb3",
+      "size": 7285952,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.1",
       "file": "officeace-1.0.1-windows-arm64.zip",
