@@ -14,7 +14,7 @@
     "warn": 0,
     "fail": 0,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
   "capabilities": {
     "control": [
@@ -39,8 +39,80 @@
       "chat.generate"
     ]
   },
-  "updated_at": "2026-12-01T15:24:28Z",
+  "updated_at": "2026-12-05T15:57:39Z",
   "versions": [
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-windows-arm64.exe",
+      "sha256": "8afda104783ed1531f9fe3bf615e6dc1e5b047094bd2dc4d5c9dcccd5d269fcc",
+      "size": 6528512,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-windows-amd64.exe",
+      "sha256": "1a56edebd0ad355b2680b317b1ae792375d8bbd4b83ba1b6a251f7b856199838",
+      "size": 7192064,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-linux-arm64",
+      "sha256": "dc46e6ff5ec6d363b93823191312067a6c3f6894e598d8ce45457ad9acaf9830",
+      "size": 6422690,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-linux-amd64",
+      "sha256": "a5b6e20c0d8b107c8eeafcab3822eb515d0948b12bd01f9d935bee32bbbb09e9",
+      "size": 6967458,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-darwin-arm64",
+      "sha256": "7c3ab86841666b5fac351d8498f89099017f478cb822439a7da38940975efe34",
+      "size": 6607586,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.3",
+      "file": "qwenwork-1.0.3-darwin-amd64",
+      "sha256": "e51fa8a4dc10fd461638eb0c8ad7ebb2e2e0bfeb9b5d3b2fda7d8d7c9146179f",
+      "size": 7117888,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.2",
       "file": "qwenwork-1.0.2-windows-arm64.zip",
