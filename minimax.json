@@ -10,38 +10,86 @@
   "icon": "minimax",
   "color": "#e8392e",
   "conformance": {
-    "pass": 48,
-    "warn": 2,
-    "fail": 0,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
-  "capabilities": {
-    "control": [
-      "models.list",
-      "config.schema",
-      "config.get",
-      "config.set",
-      "auth.methods",
-      "auth.begin",
-      "auth.status",
-      "auth.finish",
-      "auth.cancel",
-      "accounts.list",
-      "accounts.resource_detail",
-      "accounts.refresh",
-      "accounts.checkin",
-      "credits.get",
-      "stats.get",
-      "health.check",
-      "ping"
-    ],
-    "conversation": [
-      "chat.generate"
-    ]
-  },
-  "updated_at": "2026-12-01T14:34:11Z",
+  "updated_at": "2026-12-05T15:58:16Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-windows-arm64.exe",
+      "sha256": "4277c65dd1ba5e3583a5153de37bc437f8c382c3b50164ca59487aa49665c31e",
+      "size": 6506496,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-windows-amd64.exe",
+      "sha256": "2c337329fa3b731708935cc57713dd999f1b9082dadca4e57f3b3ccca54cb99a",
+      "size": 7168000,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-linux-arm64",
+      "sha256": "c8e31479a2b8470700cecc28c623fee7c27c95e288642674679f474382fbdc49",
+      "size": 6488226,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-linux-amd64",
+      "sha256": "606e0b2a1eb6342d8e96c9215b54274764317c98afa91dcfba0086701e5af190",
+      "size": 6963362,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-darwin-arm64",
+      "sha256": "3cdbfda074b8edffe3e2ea0fa783e074185e82b7b89c9b6eaf15072927055ade",
+      "size": 6579026,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "minimax-1.0.2-darwin-amd64",
+      "sha256": "51755a99e2f01c3dde225d504448814da8d6a0bd990a56acad5afa817a771a3b",
+      "size": 7085440,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.1",
       "file": "minimax-1.0.1-windows-arm64.zip",
