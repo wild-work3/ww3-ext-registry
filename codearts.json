@@ -10,38 +10,86 @@
   "icon": "codearts",
   "color": "#c7000b",
   "conformance": {
-    "pass": 49,
-    "warn": 1,
-    "fail": 0,
+    "pass": 0,
+    "warn": 0,
+    "fail": 1,
     "mode": "offline",
-    "at": "2026-12-01"
+    "at": "2026-12-05"
   },
-  "capabilities": {
-    "control": [
-      "config.schema",
-      "config.get",
-      "config.set",
-      "auth.methods",
-      "auth.begin",
-      "auth.status",
-      "auth.finish",
-      "auth.cancel",
-      "accounts.list",
-      "accounts.resource_detail",
-      "accounts.refresh",
-      "accounts.checkin",
-      "models.list",
-      "credits.get",
-      "stats.get",
-      "health.check",
-      "ping"
-    ],
-    "conversation": [
-      "chat.generate"
-    ]
-  },
-  "updated_at": "2026-12-01T14:33:59Z",
+  "updated_at": "2026-12-05T15:58:04Z",
   "versions": [
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-windows-arm64.exe",
+      "sha256": "7451f442922b894d389d83a934a61136d9e3636a7ed09d8923ca6624ada5c60e",
+      "size": 7187456,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-windows-amd64.exe",
+      "sha256": "c7839a1fb0ca00b05f2789a58fb68b973b57307b70b28959d5e2c77cb3347e85",
+      "size": 7914496,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-linux-arm64",
+      "sha256": "96d611223420dddb2cf00c2d698f06228a71dd9cdb965624891a577b62bb99e1",
+      "size": 7078050,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-linux-amd64",
+      "sha256": "e0ba741bca9ae5a341c7c8d17929a557b71b37fda070cdbb4e065ddd70aff866",
+      "size": 7688354,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-darwin-arm64",
+      "sha256": "1fe6acc8fa34ee9054bde5a6b947ba9b213069b45c9ff586e8a8b0df772f00b1",
+      "size": 7257042,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "version": "1.0.2",
+      "file": "codearts-1.0.2-darwin-amd64",
+      "sha256": "6fb65b8f170e7f27c3849e9eee65311ed9f63edf5c62dfe07780656f970a7390",
+      "size": 7827840,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      }
+    },
     {
       "version": "1.0.1",
       "file": "codearts-1.0.1-windows-arm64.zip",
