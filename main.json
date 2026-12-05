@@ -9,12 +9,12 @@
   "icon": "ww3",
   "color": "#2f6bff",
   "status": "verified",
-  "updated_at": "2026-11-30T14:19:20Z",
+  "updated_at": "2026-12-05T16:20:00Z",
   "gateway": {
-    "version": "0.9.1",
-    "sha256": "67511fc44e3007cea533c1a7300d2e74802948c10ac97934c32484320870e03c",
-    "size": 9662464,
-    "note": "手动替换：停 gateway → wild-work3.exe 改名为 wild-work3.exe.old → 放入新文件 → 重启"
+    "version": "0.9.5",
+    "sha256": "d11ca4a5e46ce5a051edb5f9c1fa3c9a3874249b1ee4f52495c12674d63cb98b",
+    "size": 9673728,
+    "note": "手动替换 gateway：停机后更换 wild-work3.exe 并重启"
   },
   "versions": [
     {
@@ -112,6 +112,102 @@
         "min": "0.9.1"
       },
       "changelog": "主仓契约 v1.1.0 对齐（core + custom-api + agent）"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-darwin-amd64.zip",
+      "sha256": "1c050470473a001a51fa2dd88ecab57cebd8a343d4ae54daeb5f7532373f86e4",
+      "size": 9016124,
+      "os": "darwin",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-darwin-arm64.zip",
+      "sha256": "7372b08bbfc9e0326f4d814e401bbedf96376d38dc8b02348ea9af4935adef2c",
+      "size": 8297338,
+      "os": "darwin",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-linux-amd64.zip",
+      "sha256": "69f16818534104234048ef8076f071204621f0647973b6dfdaec534ce46f05b0",
+      "size": 8940218,
+      "os": "linux",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-linux-arm64.zip",
+      "sha256": "ee403d9b68eb1ef576455f8f7d81aa0e1a7d4b7db6beb0980fe81d73e4777d6f",
+      "size": 8048268,
+      "os": "linux",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-windows-amd64.zip",
+      "sha256": "412fb8c60c79bbad9b7f5d7fe36d66dc182ce3748d20de00377cbde4e7672fa1",
+      "size": 9122544,
+      "os": "windows",
+      "arch": "amd64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
+    },
+    {
+      "version": "0.9.5",
+      "file": "main-0.9.5-windows-arm64.zip",
+      "sha256": "dc5e4a833130766ce96c1492fdddf5a7edae586f2a26c531bd2e6b3153430ae8",
+      "size": 8129856,
+      "os": "windows",
+      "arch": "arm64",
+      "protocol": {
+        "min": 1,
+        "max": 1
+      },
+      "gateway": {
+        "min": "0.9.5"
+      },
+      "changelog": "插件级凭据解耦、三级 trace 与奖励能力过渡"
     }
   ]
 }
